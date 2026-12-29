@@ -2,8 +2,8 @@
 
 Analytical and numerical modeling suite accompanying the preprint:
 
-> **Aicha Soulef Belgour**, *"Self-Powered Thermoelectric Stabilization of Silicon Microring Resonators: Theory, Feasibility Limits, and a Hybrid Athermal Architecture,"* Preprint (Analytical and Numerical Modeling Study), December 2026.  
-> ORCID: [0009-0009-9281-2842](https://orcid.org/0009-0009-9281-2842)
+ **Aicha Soulef Belgour**, *"Self-Powered Thermoelectric Stabilization of Silicon Microring Resonators: Theory, Feasibility Limits, and a Hybrid Athermal Architecture,"* Preprint (Analytical and Numerical Modeling Study), December 2026.  
+ ORCID: [0009-0009-9281-2842](https://orcid.org/0009-0009-9281-2842)
 
 All results in this repository are analytical or numerical simulations. No physical device was fabricated or measured.
 
