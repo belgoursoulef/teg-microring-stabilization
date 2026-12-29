@@ -48,4 +48,4 @@ If you use these scripts, please cite the preprint and link to this repository.
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License see the [LICENSE](LICENSE) file for details.
